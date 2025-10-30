@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energy Audit Survey</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Energy Audit Survey Form</h2>
+    <form id="surveyForm">
+      <label>Name:</label>
+      <input type="text" id="name" required />
+
+      <label>Email:</label>
+      <input type="email" id="email" required />
+
+      <label>Electricity usage per month (kWh):</label>
+      <input type="number" id="electricity" required />
+
+      <label>Most used electrical appliances:</label>
+      <input type="text" id="appliances" required />
+
+      <label>Are you interested in using renewable energy?</label>
+      <select id="renewable">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+
+      <label>Additional Comments:</label>
+      <textarea id="comments"></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
